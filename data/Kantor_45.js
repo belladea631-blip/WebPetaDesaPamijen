@@ -1,0 +1,1 @@
+var json_Kantor_45 = {"type":"FeatureCollection","name":"Kantor_45","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"179","Nama":"Balai Desa Pamijen","Alamat":"Pamijen Kec.Sokaraja, Kab.Banyumas, Jawa Tengah"},"geometry":{"type":"Point","coordinates":[109.275725748022253,-7.442027492126387]}}]}
